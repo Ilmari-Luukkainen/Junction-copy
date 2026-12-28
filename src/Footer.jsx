@@ -50,14 +50,13 @@ function Footer() {
 
             <div className="footer-info">
                 <address style={{ fontStyle: 'normal' }}>
-                    <p>16–18 October 2026</p>
+                    {/* <p>16–18 October 2026</p> */}
                     <p>Turku, Finland</p>
                 </address>
                 <p>
                     <a href="https://hackjunction.com" rel="external">hackjunction.com</a>
                 </p>
-                
-                    
+                <a className="footer-privacy-link" href="#/privacy-policy">Privacy Policy</a>
             </div>
 
             <div className="footer-copyright">

@@ -35,7 +35,7 @@ function Header({ onNavigate }) {
   const headerOffsetRef = useRef(0);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isExpanded, setIsExpanded] = useState(false);
-  const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
+  // const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
   const menuShellRef = useRef(null);
   const menuPanelRef = useRef(null);
   const menuItemsRef = useRef([]);
@@ -99,7 +99,8 @@ function Header({ onNavigate }) {
     return () => tl.kill();
   }, []);
 
-  // Countdown-ajastin
+  // Countdown-ajastin piilotettu väliaikaisesti.
+  /*
   useEffect(() => {
     const target = new Date(2026, 9, 16, 0, 0, 0);
     const updateCountdown = () => {
@@ -116,6 +117,7 @@ function Header({ onNavigate }) {
     const interval = setInterval(updateCountdown, 1000);
     return () => clearInterval(interval);
   }, []);
+  */
 
   const toggleMenu = () => {
     if (!isExpanded) {
@@ -149,10 +151,16 @@ function Header({ onNavigate }) {
       </div>
 
       <div className="header-center">
+        <div className="countdown">JunctionX Turku</div>
+      </div>
+
+      {/*
+      <div className="header-center">
         <div className="countdown" aria-label="Countdown to event" role="timer">
           {timeLeft.days}d {String(timeLeft.hours).padStart(2,'0')}h {String(timeLeft.minutes).padStart(2,'0')}m {String(timeLeft.seconds).padStart(2,'0')}s
         </div>
       </div>
+      */}
 
       <div className={`header-right ${isExpanded ? "open" : ""}`} ref={menuShellRef}>
         <button

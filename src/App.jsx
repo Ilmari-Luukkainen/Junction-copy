@@ -13,12 +13,14 @@ import ChallengesPage from './ChallengePage.jsx'
 import About from './About.jsx'
 import PartnersPage from './PartnersPage.jsx'
 import GoogleVerification from './google-verification.jsx'
+import PrivacyPolicy from './PrivacyPolicy.jsx'
 
 const routes = {
   '/': 'homepage',
   '/challenges': 'challenges',
   '/about': 'about',
   '/partners': 'partners',
+  '/privacy-policy': 'privacy-policy',
   '/google-verification': 'google-verification'
 }
 
@@ -28,6 +30,7 @@ const pageTitles = {
   challenges: 'Challenges | JunctionX Turku 2026',
   about: 'About Us | JunctionX Turku 2026',
   partners: 'Our Partners | JunctionX Turku 2026',
+  'privacy-policy': 'Privacy Policy | JunctionX Turku 2026',
   'google-verification': 'Google Verification | JunctionX Turku 2026'
 }
 
@@ -130,6 +133,12 @@ function App() {
         {activeSection === 'partners' && (
           <article id="partners">
             <PartnersPage />
+          </article>
+        )}
+
+        {activeSection === 'privacy-policy' && (
+          <article id="privacy-policy">
+            <PrivacyPolicy />
           </article>
         )}
 

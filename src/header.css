@@ -16,7 +16,8 @@
   padding: 12px 20px;
   height: 140px;
   box-sizing: border-box;
-  font-family: 'Montserrat', semibold;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
   will-change: transform; /* GPU-kiihdytys */
 }
 

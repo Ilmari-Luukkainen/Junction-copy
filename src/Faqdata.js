@@ -15,7 +15,7 @@ export const questions = [
     {
     id: 3,
     title: "When will the registration open?",
-    info: "The registration for JunctionXTurku will open in the summer of 2026. Keep an eye on our website and social media channels for the official announcement!"
+    info: "Registration announcements are shared on our website and social media channels."
     },
   {
     id: 4,
@@ -25,12 +25,12 @@ export const questions = [
     {
         id: 5,
         title: "When is JunctionXTurku?",
-        info: "JunctionXTurku is held annually in Turku, Finland. This year's event is scheduled for 16-18 October 2026."
+        info: "JunctionXTurku is held annually in Turku, Finland. Follow our website and social media channels for event announcements."
     },
     {
         id: 6,
         title: "How can I become a sponsor or partner?",
-        info: "If you're interested in sponsoring or partnering with JunctionXTurku, please reach out to us through our email contact@junctionxturku.com. We would love to discuss potential collaboration opportunities!"
+        info: "If you're interested in sponsoring or partnering with JunctionXTurku, please reach out to us through our email rafael.raoult@hackjunction.com. We would love to discuss potential collaboration opportunities!"
     },
     {
         id: 7,
@@ -67,9 +67,11 @@ export const questions = [
         title: "Do I need to have coding skills to participate?",
         info: "No, you don't need to have coding skills to participate in JunctionXTurku. We welcome participants with a wide range of skills. The key is to bring your unique perspective and collaborate with others to create innovative solutions!"
     },
+    /*
     {
         id: 15,
         title: "Want to volunteer?",
         info: 'We are looking for 2 Account Managers and 13 Volunteers to help us make the event weekend run smoothly! Send your CV and a brief cover letter to rafael.raoult@hackjunction.com, and please specify whether you are applying for the Account Manager role or a general Volunteer role. \n \n Privacy Notice: We collect and process your application data (CV, cover letter and preferences) solely for managing volunteer recruitment and organizing the event. Your data is accessed only by the organization team and will be deleted once the event organization ends. You may request access, correction, or deletion of your data at any time by contacting rafael.raoult@hackjunction.com.'
     },
+    */
 ];

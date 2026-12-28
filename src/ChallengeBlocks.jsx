@@ -20,9 +20,12 @@ const challenges = [
   },
   { 
     id: 3, 
-    title: 'MYSTERY CHALLENGE', 
-    description: 'A deep dive into AI and automation awaits. This track will test your ability to build scalable solutions under pressure.', 
-    path: '/challenges#mystery-challenge' 
+    titleImages: [
+      { src: '/tyks.png', alt: 'Tyks Laboratories' },
+      { src: '/mylab.svg', alt: 'Mylab' }
+    ],
+    description: 'Tyks Laboratories provides laboratory services for Turku University Hospital, from all laboratory disciplines, producing test results that doctors across Southwest Finland rely on every day to make decisions about patient care.\n\nMylab Oy is the leading expert in healthcare laboratory and diagnostic information systems in the Nordics. For over 35 years, they\'ve been connecting healthcare providers, systems and data to help build a healthier society. This October, they\'re bringing that expertise to the hackathon floor in Turku.',
+    path: '/challenges#tyks-mylab'
   }
 ];
 
@@ -30,7 +33,7 @@ const ChallengeBlocks = ({ onNavigate }) => {
   return (
     <section className="challenge-section" aria-labelledby="challenge-main-title">
       <div className="challenge-header">
-        <h2 id="challenge-main-title">Challenges</h2>
+        <h2 id="challenge-main-title">Last Year's Challenges</h2>
       </div>
       <div className="challenge-grid" role="list">
         {challenges.map((item) => (

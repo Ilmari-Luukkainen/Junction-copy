@@ -1,6 +1,6 @@
 import React from 'react'
 import DecryptedText from './Decryptedtext.jsx'
-import BorderGlow from './Borderglow.jsx'     
+// import BorderGlow from './Borderglow.jsx'
 
 export default function Landingpage() {
   return (
@@ -33,6 +33,7 @@ export default function Landingpage() {
           </div>
         </h1>
 
+        {/*
         <BorderGlow
           edgeSensitivity={30}
           glowColor="320 100 70"
@@ -45,15 +46,13 @@ export default function Landingpage() {
           colors={['#df1bae', '#2aef61', '#2aef61']}
         >
         <div style={{ padding: '0px' }}>
-          <button 
+          <button
             className="register-button"
             onClick={() => window.location.href = 'https://hackjunction.app/hackathons/junctionx-turku-2026'}
             style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}
           >
             <span>Register</span>
-            
-            {/* Ulkoisen linkin SVG-ikoni */}
-            <svg 
+            <svg
               xmlns="http://www.w3.org/2000/svg" 
               width="16" 
               height="16" 
@@ -70,14 +69,16 @@ export default function Landingpage() {
             </svg>
           </button>
         </div>
-          
         </BorderGlow>
+        */}
       </div>
 
       <div className="bottom-bar">
           <div className="bar-texts">
+              {/*
               <time className="bar-text-left" dateTime="2026-10-16">16-18 October</time>
               <div className="bar-line" role="presentation"></div>
+              */}
               <p className="bar-text-right">Turku, Finland</p>
           </div>
       </div>

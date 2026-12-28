@@ -38,7 +38,7 @@ const PARTNERS_DUPLICATED = [...PARTNERS, ...PARTNERS];
 const Partners = () => {
   return (
     <section className="partners" aria-labelledby="our-partners">
-      <h5 id="our-partners">Our Partners:</h5>
+      <h5 id="our-partners">Last Year's Partners</h5>
       <div className="carousel" role="region" aria-label="Partner carousel">
         <div className="partners-grid">
           {PARTNERS_DUPLICATED.map((partner, idx) => (

@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap');
-
 .footer {
   display: flex;
   align-items: center;
@@ -9,7 +7,7 @@
   width: 100%;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   gap: 40px;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   background: rgb(16, 15, 15);
 
   @media (max-width: 768px) {
@@ -33,7 +31,7 @@
   flex-direction: column;
   gap: 8px; /* väli kuvien väliin */ 
   align-items: flex-start;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   color: rgb(186, 184, 184);
 
   @media (max-width: 768px) {
@@ -100,7 +98,7 @@
   flex-direction: column;
   gap: 8px; /* väli tekstin väliin */
   align-items: center;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   color: rgb(186, 184, 184);
 
   @media (max-width: 768px) {
@@ -121,7 +119,7 @@
   flex-direction: column;
   gap: 8px; /* väli tekstin väliin */
   align-items: center;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   color: rgb(186, 184, 184);
 
   @media (max-width: 768px) {
@@ -137,13 +135,22 @@
   }
 }
 
+.footer-privacy-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-privacy-link:hover {
+  color: #fff;
+}
+
 .footer-copyright {
   display: flex;
   flex: 1;
   flex-direction: column;
   gap: 4px; /* väli tekstiin */
   align-items: flex-end;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   color: rgb(186, 184, 184);
 
   @media (max-width: 768px) {

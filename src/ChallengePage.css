@@ -3,7 +3,7 @@
   min-height: 100vh;
   background-color: #0f0a14;
   color: #e0e0e0;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   position: relative;
   overflow-x: hidden;
   padding: 80px 20px;
@@ -12,7 +12,7 @@
 }
 
 .p{
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   color: #9ca3af;
   font-size: 0.95rem;
   line-height: 1.5;
@@ -48,13 +48,14 @@
   z-index: 1;
   max-width: 900px;
   width: 100%;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
 }
 
 .info-header {
   margin-bottom: 60px;
   margin-top: 30px;
-  font-family: 'Montserrat Medium';
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
 }
 
 .accent-line {
@@ -71,7 +72,7 @@
   letter-spacing: -3px;
   margin: 0 0 20px 0;
   color: #ffffff;
-  font-family: 'Montserrat Medium';
+  font-family: 'Montserrat', sans-serif;
 }
 
 .text-highlight {
@@ -83,7 +84,7 @@
   color: #9ca3af;
   max-width: 600px;
   line-height: 1.6;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
 
 }
 
@@ -98,7 +99,7 @@
 }
 
 .step-num {
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
   color: #df1bae;
   font-size: 0.9rem;
   font-weight: bold;
@@ -106,7 +107,8 @@
 
 .info-item h3 {
   font-size: 1.5rem;
-  font-family: 'Montserrat Medium';
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
   margin: 10px 0;
   color: #fff;
 }
@@ -115,7 +117,7 @@
   color: #9ca3af;
   font-size: 0.95rem;
   line-height: 1.5;
-  font-family: 'Lato Normal';
+  font-family: 'Lato', sans-serif;
 
 }
 
@@ -167,6 +169,17 @@
   max-width: 250px;
   height: auto;
   object-fit: contain;
+}
+
+.challenge-partner-logos img {
+  width: min(42%, 340px);
+  max-width: 340px;
+  max-height: 100px;
+}
+
+.challenge-partner-logos {
+  flex-wrap: wrap;
+  gap: clamp(1rem, 4vw, 2rem);
 }
 
 

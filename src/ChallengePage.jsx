@@ -89,20 +89,26 @@ const ChallengePage = () => {
           </div>
         </article>
 
-        <article className="challenge-box" id="mystery-challenge">
-          <h2>MYSTERY CHALLENGE</h2>
-          <div className="challenge-image">
-            <img 
-              src="./questionmark.webp" 
-              alt="Deep dive AI and automation mystery placeholder" 
+        <article className="challenge-box" id="tyks-mylab">
+          <h2>Tyks Laboratories &amp; Mylab</h2>
+          <div className="challenge-image-if challenge-partner-logos">
+            <img
+              src="/tyks.png"
+              alt="Tyks Laboratories"
               loading="lazy"
               decoding="async"
-              width="800"
-              height="450"
-            /> 
+            />
+            <img
+              src="/mylab.svg"
+              alt="Mylab"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
           <div className="challenge-description">
-            <p>A deep dive into AI and automation awaits. This track will test your ability to build scalable solutions under pressure.</p>
+            <p>Tyks Laboratories provides laboratory services for Turku University Hospital, from all laboratory disciplines, producing test results that doctors across Southwest Finland rely on every day to make decisions about patient care.</p>
+            <br />
+            <p>Mylab Oy is the leading expert in healthcare laboratory and diagnostic information systems in the Nordics. For over 35 years, they&apos;ve been connecting healthcare providers, systems and data to help build a healthier society. This October, they&apos;re bringing that expertise to the hackathon floor in Turku.</p>
           </div>
         </article>
       </div>
